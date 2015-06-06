@@ -169,6 +169,7 @@ Response
     token: "67c38b2c25b8ec20ca373df176f217826c1acb80",    // optional
     type: "none" | "github" | ... ,
     public: true,
+    project: archci
     url: "git@github.com:ArchCI/archci.git",
     commit: "ccf4d8b385117aab1e30b46bfa0d887f621b9423"
 }]
