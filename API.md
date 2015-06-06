@@ -1,7 +1,43 @@
 ## Webhooks
-
 ```
 POST /hooks
+```
+
+## Account
+
+### Create
+```
+POST /account
+```
+Request
+```
+{   username: "wizawu",
+    password: "123456",
+   email: "wizawu@gmail.com"
+}
+```
+
+### Login
+```
+POST /login
+```
+Request
+```
+{   username: "wizawu",
+    password: "123456"
+}
+```
+
+### Get Login Information
+```
+GET /login
+```
+Request
+```
+{   id: 1,
+    username: "wizawu",
+    email: "wizawu@gmail.com"
+}
 ```
 
 ## Builds
@@ -22,11 +58,12 @@ Request
     url: "git@github.com:ArchCI/archci.git"
 }
 ```
-Response
-```
-Status: 201
-```
 
+### Get All Projects
+```
+GET /projects
+```
+Response 
 ## Images
 
 ```
