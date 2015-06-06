@@ -53,12 +53,24 @@ GET /builds
 ```
 Request
 ```
-{   search: "arch"    // optional
+{   search: "arch",    // optional
+    active: true
 }
 ```
 Response
 ```
 ```
+
+### Get Build Logs
+```
+GET /builds/:id/log
+GET /builds/:id/log/:partId
+```
+Repsonse
+```
+{   log: "apt-get install golang",
+    lastId: 10    // optional
+}
 
 ## Projects
 
@@ -86,5 +98,12 @@ Response
 
 ## Workers
 
+### Get A Task
 ```
+GET /tasks
+```
+Response
+```
+{
+}
 ```
