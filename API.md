@@ -163,7 +163,7 @@ GET /tasks
 ```
 Response
 ```
-{
+[{
     "id": 123,    // Task ID
     login: "wizawu",    // optional
     token: "67c38b2c25b8ec20ca373df176f217826c1acb80",    // optional
@@ -171,8 +171,14 @@ Response
     public: true,
     url: "git@github.com:ArchCI/archci.git",
     commit: "ccf4d8b385117aab1e30b46bfa0d887f621b9423"
-}
+}]
 ```
+
+Parameters
+```
+number
+```
+`GET /tasks?number=1` will return one task.
 
 http://stackoverflow.com/questions/10046027/having-trouble-downloading-git-archive-tarballs-from-private-repo
 
