@@ -49,7 +49,7 @@ Request
 
 ### Get Active Builds
 ```
-GET /builds
+GET /builds/active
 ```
 
 ### Search Builds
