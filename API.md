@@ -94,8 +94,7 @@ GET /projects
 ```
 Response 
 ```
-{   total: 20,
-    projects: [
+ [
         {   id: 1
             type: "github",
             owner: "wizawu",
@@ -104,7 +103,6 @@ Response
         },
         ...
     ]
-}
 ```
 
 ## Images
@@ -126,8 +124,7 @@ GET /images
 ```
 Response
 ```
-{   total: 20
-    images: [
+[
         {   id: 1,
             name: "debian",
             size: 517233948,
@@ -137,7 +134,6 @@ Response
         },
         ...
     ]
-}
 ```
 
 ### Get Image Information
