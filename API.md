@@ -99,7 +99,8 @@ Response
             type: "github",
             owner: "wizawu",
             repository: "archici",
-            description: "Hello"
+            description: "Hello",
+            domain: "github.com"
         },
         ...
     ]
