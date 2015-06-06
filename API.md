@@ -13,7 +13,12 @@ Request
 ```
 {   username: "wizawu",
     password: "123456",
-   email: "wizawu@gmail.com"
+    email: "wizawu@gmail.com"
+}
+```
+Response
+```
+{   id: 1
 }
 ```
 
@@ -42,6 +47,16 @@ Request
 
 ## Builds
 
+### Get Active Builds
+```
+GET /builds
+```
+Request
+```
+{   search: "arch"    // optional
+}
+```
+Response
 ```
 ```
 
