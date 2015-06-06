@@ -189,3 +189,17 @@ Request
 {    status: 0
 }
 ```
+
+### Get Worker List
+```
+GET /workers
+```
+Response
+```
+[   {   ip: "192.168.1.0",
+         busy: true,
+         contacted: "2015-06-06T07:28:08.375Z"
+    },
+    ...
+]
+```
