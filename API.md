@@ -66,10 +66,10 @@ Response
 GET /builds/:id/log
 GET /builds/:id/log/:partId
 ```
-Repsonse
+Response
 ```
 {   log: "apt-get install golang",
-    lastId: 10    // optional
+    last: 10    // optional
 }
 
 ## Projects
@@ -91,9 +91,66 @@ Request
 GET /projects
 ```
 Response 
+```
+{   total: 20,
+    projects: [
+        {   id: 1
+            type: "github",
+            owner: "wizawu",
+            repository: "archici",
+            description: "Hello"
+        },
+        ...
+    ]
+}
+```
+
 ## Images
 
+### Create A Image
 ```
+POST /images
+```
+Request
+```
+{   name: "debian-mysql",
+    dockerfile: "apt-get install -y mysql"
+}
+```
+
+### Get Image List
+```
+GET /images
+```
+Response
+```
+{   total: 20
+    images: [
+        {   id: 1,
+            name: "debian",
+            size: 517233948,
+            dockerfile: "go version",
+            created: "2015-05-01T00:59:53.889834584Z",
+            url: "hub.archci.com/debian"
+        },
+        ...
+    ]
+}
+```
+
+### Get Image Information
+```
+GET /images/:id
+```
+Response
+```
+{   id: 1,
+    name: "debian",
+    size: 517233948,
+    dockerfile: "go version",
+    created: "2015-05-01T00:59:53.889834584Z",
+    url: "hub.archci.com/debian"
+}
 ```
 
 ## Workers
@@ -105,5 +162,23 @@ GET /tasks
 Response
 ```
 {
+    "id": 123,    // Task ID
+    login: "wizawu",    // optional
+    token: "67c38b2c25b8ec20ca373df176f217826c1acb80",    // optional
+    type: "none" | "github" | ... ,
+    url: "git@github.com:ArchCI/archci.git",
+    commit: "ccf4d8b385117aab1e30b46bfa0d887f621b9423"
+}
+```
+
+http://stackoverflow.com/questions/10046027/having-trouble-downloading-git-archive-tarballs-from-private-repo
+
+### Finish A Task
+```
+PUT /tasks/:id
+```
+Request
+```
+{    status: 0
 }
 ```
