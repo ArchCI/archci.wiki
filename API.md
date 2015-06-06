@@ -51,14 +51,15 @@ Request
 ```
 GET /builds
 ```
+
+### Search Builds
+```
+GET /builds/search
+```
 Request
 ```
-{   search: "arch",    // optional
-    active: true
+{   keyword: "archci"
 }
-```
-Response
-```
 ```
 
 ### Get Build Logs
@@ -71,6 +72,7 @@ Response
 {   log: "apt-get install golang",
     last: 10    // optional
 }
+```
 
 ## Projects
 
@@ -166,6 +168,7 @@ Response
     login: "wizawu",    // optional
     token: "67c38b2c25b8ec20ca373df176f217826c1acb80",    // optional
     type: "none" | "github" | ... ,
+    public: true,
     url: "git@github.com:ArchCI/archci.git",
     commit: "ccf4d8b385117aab1e30b46bfa0d887f621b9423"
 }
